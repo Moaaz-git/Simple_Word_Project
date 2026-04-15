@@ -1,0 +1,11 @@
+D:\.Net\SimpleWordApp\bin\Debug\SimpleWordApp.exe.config
+D:\.Net\SimpleWordApp\bin\Debug\SimpleWordApp.exe
+D:\.Net\SimpleWordApp\bin\Debug\SimpleWordApp.pdb
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.csproj.AssemblyReference.cache
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.Form1.resources
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.Properties.Resources.resources
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.csproj.GenerateResource.cache
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.csproj.CoreCompileInputs.cache
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.exe
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.pdb
+D:\.Net\SimpleWordApp\obj\Debug\SimpleWordApp.exe.config

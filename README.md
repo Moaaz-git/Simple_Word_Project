@@ -24,7 +24,7 @@
 
 | Main Interface |
 |:--------------:|
-| ![Simple Word Main Window](screenshot.png) |
+| ![Screenshot](Screenshot%202026-04-15%20113326.png) |
 
 ---
 
